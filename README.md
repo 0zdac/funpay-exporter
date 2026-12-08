@@ -1,7 +1,7 @@
 # funpay-exporter
 simple funpay chat exporter with good design (i think)
 ## extension
-1. download this repository as a zip and unpack it
+1. download lastest build from release (zip with name `fpexport`)
 2. open `chrome://extensions/` and enable developer mode
 3. click load unpacked shi and select the unpacked folder
 4. open any chat on funpay, click triple dot next to notifications and hit export chat
